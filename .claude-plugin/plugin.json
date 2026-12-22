@@ -1,0 +1,12 @@
+{
+  "name": "vada",
+  "displayName": "Vada",
+  "version": "1.0.0",
+  "description": "Prepare for 360-degree reviews and one-on-one meetings using your Vada feedback, shout-outs, and team insights.",
+  "author": {
+    "name": "Vada",
+    "url": "https://tryvada.io"
+  },
+  "license": "MIT",
+  "privacyPolicyUrl": "https://tryvada.io/privacy/"
+}

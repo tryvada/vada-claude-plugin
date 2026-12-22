@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "vada": {
+      "type": "http",
+      "url": "https://api.tryvada.io/mcp"
+    }
+  }
+}
